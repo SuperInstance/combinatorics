@@ -6,6 +6,11 @@ license = "MIT OR Apache-2.0"
 repository = "https://github.com/SuperInstance/combinatorics"
 description = "Combinatorics in Rust — counting, Burnside's lemma, Catalan numbers, generating functions, graph enumeration"
 
+homepage = "https://github.com/SuperInstance/combinatorics"
+documentation = "https://docs.rs/combinatorics-rs"
+readme = "README.md"
+keywords = ["combinatorics", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
 nalgebra = "0.35"
 serde = { version = "1", features = ["derive"] }
